@@ -210,15 +210,17 @@ def analyze_report(payload: NLPAnalyzeRequest):
     return analyze_emergency_report(payload.report)
 
 
+
 @app.post("/api/geo/locate")
 def locate_report(payload: NLPAnalyzeRequest):
     return locate(payload.report)
 
-
 @app.post("/api/rag/guidance")
 def guidance(payload: GuidanceRequest):
-    return retrieve_guidance(payload.query, payload.hazard)
-
+    try:
+        return retrieve_guidance(payload.query, payload.hazard)
+    except (ImportError, OSError, RuntimeError) as exc:
+        raise HTTPException(status_code=503, detail="Semantic RAG unavailable. Install requirements-rag.txt and check model download access.") from exc
 
 @app.post("/api/vision/analyze")
 def vision_analyze(payload: ImageUpload):
@@ -227,8 +229,7 @@ def vision_analyze(payload: ImageUpload):
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
     except (ImportError, OSError, RuntimeError) as exc:
-        raise HTTPException(status_code=503, detail="Vision model unavailable. Install requirements-vision.txt and check model download access.") from exc
-
+        raise HTTPException(status_code=503, detail="Install requirements-vision.txt and check model download access.") from exc
 
 @app.get("/api/weather/risk")
 def weather_risk(

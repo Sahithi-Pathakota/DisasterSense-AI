@@ -128,7 +128,8 @@ input[type="file"] { padding: 7px; font-size: 11px; }
 @media (max-width: 760px) { .severity-strip { grid-template-columns: repeat(2, 1fr); }.map-location-select { max-width: 48%; } }
 @media (max-width: 760px) { .weather-coordinate-form { grid-template-columns: 1fr 1fr; }.weather-coordinate-form button { width: 100%; }.weather-readings { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 420px) { .stats-grid { gap: 8px; }.stat-card { padding: 12px; }.report-actions { flex-direction: column; align-items: stretch; }.report-actions select { width: 100%; } }
- .agent-workspace h4 { margin: 12px 0 5px; }
- .agent-workspace p { line-height: 1.5; }
- .agent-workspace hr { border: 0; border-top: 1px solid #e2e9ef; margin: 20px 0; }
- .agent-workspace > .submit { margin-top: 10px; }
+
+.agent-workspace h4 { margin: 12px 0 5px; }
+.agent-workspace p { line-height: 1.5; }
+.agent-workspace hr { border: 0; border-top: 1px solid #e2e9ef; margin: 20px 0; }
+.agent-workspace > .submit { margin-top: 10px; }
