@@ -1,0 +1,9 @@
+**/node_modules/
+**/.env
+**/.venv/
+**/__pycache__/
+*.py[cod]
+*.log
+backend/disastersense.db
+backend/uploads/
+backend/chroma_data/

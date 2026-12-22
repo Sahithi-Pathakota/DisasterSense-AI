@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+SQLAlchemy>=2.0,<3.0
+psycopg[binary]>=3.2,<4.0
+python-dotenv>=1.0,<2.0
+pypdf>=5.0,<7.0
+truststore>=0.10,<1.0

@@ -1,0 +1,7 @@
+[
+  {"id":"flood","hazards":["Flood","Storm","Cyclone"],"title":"Flood safety","text":"Avoid walking or driving through floodwater. Follow local evacuation instructions and move to higher ground when directed.","url":"https://www.ready.gov/floods"},
+  {"id":"earthquake","hazards":["Earthquake"],"title":"Earthquake safety","text":"During shaking, drop, cover and hold on. Stay away from windows and follow local authorities after shaking stops.","url":"https://www.ready.gov/earthquakes"},
+  {"id":"wildfire","hazards":["Wildfire"],"title":"Wildfire safety","text":"Follow evacuation instructions from local authorities. Avoid smoke and leave early when advised.","url":"https://www.ready.gov/wildfires"},
+  {"id":"landslide","hazards":["Landslide"],"title":"Landslide safety","text":"Stay away from unstable slopes and debris flows. Follow local warnings and move away from the path of a slide if safe.","url":"https://www.ready.gov/landslides"},
+  {"id":"hurricane","hazards":["Cyclone","Storm"],"title":"Hurricane safety","text":"Monitor official storm alerts. Follow evacuation orders and shelter away from windows when instructed.","url":"https://www.ready.gov/hurricanes"}
+]
